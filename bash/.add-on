@@ -1,0 +1,14 @@
+## 更新配置
+dotu() {
+    # 使用 () 包裹命令会在子进程中运行，执行完后当前终端路径不会改变
+    (
+        cd "$HOME/.flinty" || exit
+        if git pull; then
+            echo "Git updated."
+        fi
+    )
+    
+    # 在主进程刷新配置
+    source ~/.bashrc
+    echo "Config reloaded successfully!"
+}
