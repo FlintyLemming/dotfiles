@@ -30,6 +30,12 @@ Host inc-radxa
     IdentityFile ~/.flinty/ssh/inc-radxa.pub
     IdentitiesOnly yes
 
+Host inc-backup-server
+    HostName 10.0.88.33
+    User aiteam
+    IdentityFile ~/.flinty/ssh/inc-backup-server.pub
+    IdentitiesOnly yes
+
 Host idc-ucloud
     HostName 113.31.174.4
     User root
