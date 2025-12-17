@@ -9,6 +9,6 @@ dotu() {
     )
     
     # 在主进程刷新配置
-    source ~/.bashrc
+    source ~/.bash_profile
     echo "Config reloaded successfully!"
 }
