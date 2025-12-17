@@ -86,3 +86,9 @@ Host hf-qts
     User FlintyLemming
     IdentityFile ~/.flinty/ssh/hf-qts.pub
     IdentitiesOnly yes
+
+Host nj-fnos
+    HostName 192.168.2.6
+    User FlintyLemming
+    IdentityFile ~/.flinty/ssh/nj-fnos.pub
+    IdentitiesOnly yes
