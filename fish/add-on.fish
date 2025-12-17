@@ -6,4 +6,5 @@ function ls --description 'alias ls to eza if possible'
     end
 end
 
-abbr -a port 'sudo ss -tulnp | grep '
+abbr -a port 'sudo ss -tulnp | grep'
+abbr -a process 'ps aux | grep'
