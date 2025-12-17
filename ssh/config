@@ -68,6 +68,13 @@ Host idc-hf-qts
     IdentityFile ~/.flinty/ssh/hf-qts.pub
     IdentitiesOnly yes
 
+Host idc-nj-fnos
+    HostName 112.31.107.190
+    Port 8842
+    User FlintyLemming
+    IdentityFile ~/.flinty/ssh/nj-fnos.pub
+    IdentitiesOnly yes
+
 Host hf-linux
     HostName 192.168.5.12
     User flintylemming
