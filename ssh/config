@@ -42,6 +42,12 @@ Host idc-ucloud
     IdentityFile ~/.flinty/ssh/idc-ucloud.pub
     IdentitiesOnly yes
 
+Host idc-aliyun-sh
+    HostName 47.100.113.57
+    User ecs-user
+    IdentityFile ~/.flinty/ssh/idc-aliyun-sh.pub
+    IdentitiesOnly yes
+
 Host idc-aws-sg
     HostName 52.220.5.200
     User admin
