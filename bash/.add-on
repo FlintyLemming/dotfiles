@@ -12,3 +12,5 @@ dotu() {
     source ~/.bash_profile
     echo "Config reloaded successfully!"
 }
+
+alias ssh='/c/Windows/System32/OpenSSH/ssh.exe'
