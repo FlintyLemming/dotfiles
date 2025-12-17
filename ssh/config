@@ -1,0 +1,50 @@
+Host inc-r750xa
+    HostName 10.0.24.20
+    User ubuntu
+    Port 22
+    IdentityFile ~/.flinty/ssh/inc-r750xa.pub
+    IdentitiesOnly yes
+
+Host inc-backup-server
+    HostName 10.0.88.33
+    User aiteam
+    IdentityFile ~/.flinty/ssh/inc-backup-server.pub
+    IdentitiesOnly yes
+
+Host inc-xe9680
+    HostName 10.0.24.40
+    User flintylemming
+    Port 22
+    IdentityFile ~/.flinty/ssh/inc-xe9680.pub
+    IdentitiesOnly yes
+
+Host inc-dev
+    HostName 172.16.48.254
+    User flintylemming
+    IdentityFile ~/.flinty/ssh/inc-dev.pub
+    IdentitiesOnly yes
+
+Host inc-radxa
+    HostName 172.16.49.114
+    User flintylemming
+    IdentityFile ~/.flinty/ssh/inc-radxa.pub
+    IdentitiesOnly yes
+
+Host idc-ucloud
+    HostName 113.31.174.4
+    User root
+    IdentityFile ~/.flinty/ssh/idc-ucloud.pub
+    IdentitiesOnly yes
+
+Host idc-aws-sg
+    HostName 52.220.5.200
+    User admin
+    IdentityFile ~/.flinty/ssh/idc-aws-sg.pub
+    IdentitiesOnly yes
+
+Host idc-hf-linux
+    HostName 112.31.107.190
+    Port 8850
+    User flintylemming
+    IdentityFile ~/.flinty/ssh/hf-linux.pub
+    IdentitiesOnly yes
