@@ -5,3 +5,5 @@ function ls --description 'alias ls to eza if possible'
         command ls -la $argv
     end
 end
+
+abbr -a port 'sudo ss -tulnp | grep '
