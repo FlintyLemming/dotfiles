@@ -64,7 +64,7 @@ Host idc-hf-linux
 Host idc-hf-qts
     HostName 112.31.107.190
     Port 8845
-    User flintylemming
+    User FlintyLemming
     IdentityFile ~/.flinty/ssh/hf-qts.pub
     IdentitiesOnly yes
 
@@ -76,6 +76,6 @@ Host hf-linux
 
 Host hf-qts
     HostName 192.168.5.6
-    User flintylemming
+    User FlintyLemming
     IdentityFile ~/.flinty/ssh/hf-qts.pub
     IdentitiesOnly yes
