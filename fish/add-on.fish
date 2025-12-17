@@ -8,3 +8,5 @@ end
 
 abbr -a port 'sudo ss -tulnp | grep'
 abbr -a process 'ps aux | grep'
+
+alias dotu='cd $HOME/.flinty && git pull'
