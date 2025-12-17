@@ -9,4 +9,4 @@ end
 abbr -a port 'sudo ss -tulnp | grep'
 abbr -a process 'ps aux | grep'
 
-alias dotu='cd $HOME/.flinty && git pull'
+alias dotu='cd $HOME/.flinty && git pull && source ~/.config/fish/config.fish'
