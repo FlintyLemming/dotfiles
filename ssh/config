@@ -154,3 +154,9 @@ Host nj-nanopi-neo3
     User root
     IdentityFile ~/.flinty/ssh/nj-nanopi-neo3.pub
     IdentitiesOnly yes
+
+Host sdwan-us-la
+    HostName 192.168.99.7
+    User root
+    IdentityFile ~/.flinty/ssh/us-la.pub
+    IdentitiesOnly yes
