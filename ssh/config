@@ -5,7 +5,6 @@ Host *
 Host inc-r750xa
     HostName 10.0.24.20
     User ubuntu
-    Port 22
 
 Host inc-backup-server
     HostName 10.0.88.33
@@ -14,7 +13,6 @@ Host inc-backup-server
 Host inc-xe9680
     HostName 10.0.24.40
     User flintylemming
-    Port 22
 
 Host inc-dev
     HostName 172.16.48.254
@@ -70,41 +68,35 @@ Host idc-aws-sg-hf
     Port 8848
     User admin
     IdentityFile ~/.flinty/ssh/idc-aws-sg.pub
-    IdentitiesOnly yes
 
 Host idc-hf-linux
     HostName 112.31.107.190
     Port 8850
     User flintylemming
     IdentityFile ~/.flinty/ssh/hf-linux.pub
-    IdentitiesOnly yes
 
 Host idc-hf-qts
     HostName 112.31.107.190
     Port 8845
     User FlintyLemming
     IdentityFile ~/.flinty/ssh/hf-qts.pub
-    IdentitiesOnly yes
 
 Host idc-nj-fnos-v6
     HostName nj-fnos-v6.mitsea.com
     User FlintyLemming
     IdentityFile ~/.flinty/ssh/nj-fnos.pub
-    IdentitiesOnly yes
 
 Host idc-nj-fnos
     HostName 112.31.107.190
     Port 8842
     User FlintyLemming
     IdentityFile ~/.flinty/ssh/nj-fnos.pub
-    IdentitiesOnly yes
 
 Host idc-hf-truenas
     HostName 112.31.107.190
     Port 8849
     User flintylemming
     IdentityFile ~/.flinty/ssh/hf-truenas.pub
-    IdentitiesOnly yes
 
 Host idc-hf-truenas-v6
     HostName hf-truenas-v6.mitsea.com
@@ -116,7 +108,6 @@ Host idc-hk-iepl-v6
     HostName 2408:8756:f5f:2a01:1:97a0:bb77:ff0d
     User root
     IdentityFile ~/.flinty/ssh/idc-hk-iepl.pub
-    IdentitiesOnly yes
 
 Host idc-aliyun-sg
     HostName 47.237.137.245
@@ -159,11 +150,9 @@ Host sdwan-us-la
     HostName 192.168.99.7
     User root
     IdentityFile ~/.flinty/ssh/us-la.pub
-    IdentitiesOnly yes
 
 Host frp-inc-xe9680
     HostName frp-panel.mitsea.cn
     User flintylemming
     Port 7010
     IdentityFile ~/.flinty/ssh/inc-xe9680.pub
-    IdentitiesOnly yes
