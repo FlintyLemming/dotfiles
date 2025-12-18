@@ -68,7 +68,7 @@ Host idc-hf-qts
     IdentityFile ~/.flinty/ssh/hf-qts.pub
     IdentitiesOnly yes
 
-Host idc-nj-fnos
+Host idc-nj-fnos-v6
     HostName nj-fnos-v6.mitsea.com
     User FlintyLemming
     IdentityFile ~/.flinty/ssh/nj-fnos.pub
