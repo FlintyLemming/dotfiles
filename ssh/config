@@ -1,6 +1,6 @@
 Host *
     IdentitiesOnly yes
-    IdentityFile ~/.flinty/ssh/%h.pub
+    IdentityFile ~/.flinty/ssh/%n.pub
 
 Host inc-r750xa
     HostName 10.0.24.20
