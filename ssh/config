@@ -101,10 +101,10 @@ Host idc-hf-truenas-v6
     IdentityFile ~/.flinty/ssh/hf-truenas.pub
     IdentitiesOnly yes
 
-Host hk-iepl-v6
+Host idc-hk-iepl-v6
     HostName 2408:8756:f5f:2a01:1:97a0:bb77:ff0d
     User root
-    IdentityFile ~/.flinty/ssh/hk-iepl.pub
+    IdentityFile ~/.flinty/ssh/idc-hk-iepl.pub
     IdentitiesOnly yes
 
 Host hf-linux
