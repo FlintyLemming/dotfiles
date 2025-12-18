@@ -142,3 +142,9 @@ Host nj-fnos
     User FlintyLemming
     IdentityFile ~/.flinty/ssh/nj-fnos.pub
     IdentitiesOnly yes
+
+Host nj-nanopi-neo3
+    HostName 192.168.2.10
+    User root
+    IdentityFile ~/.flinty/ssh/nj-nanopi-neo3.pub
+    IdentitiesOnly yes
