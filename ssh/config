@@ -27,63 +27,43 @@ Host inc-radxa
 Host inc-backup-server
     HostName 10.0.88.33
     User aiteam
-    IdentityFile ~/.flinty/ssh/inc-backup-server.pub
-    IdentitiesOnly yes
 
 Host inc-edr1
     HostName 10.0.24.21
     User flintylemming
-    IdentityFile ~/.flinty/ssh/inc-edr1.pub
-    IdentitiesOnly yes
 
 Host inc-edr2
     HostName 10.0.24.27
     User flintylemming
-    IdentityFile ~/.flinty/ssh/inc-edr2.pub
-    IdentitiesOnly yes
 
 Host inc-ldns-dt-1221
     HostName 10.0.24.40
     Port 8851
     User flintylemming
-    IdentityFile ~/.flinty/ssh/inc-ldns-dt-1221.pub
-    IdentitiesOnly yes
 
 Host inc-arch
     HostName 172.16.49.73
     User root
-    IdentityFile ~/.flinty/ssh/inc-arch.pub
-    IdentitiesOnly yes
 
 Host inc-qts
     HostName 172.16.49.43
     User FlintyLemming
-    IdentityFile ~/.flinty/ssh/inc-qts.pub
-    IdentitiesOnly yes
 
 Host inc-dev-temp
     HostName 10.0.24.26
     User flintylemming
-    IdentityFile ~/.flinty/ssh/inc-dev-temp.pub
-    IdentitiesOnly yes
 
 Host idc-ucloud
     HostName 113.31.174.4
     User root
-    IdentityFile ~/.flinty/ssh/idc-ucloud.pub
-    IdentitiesOnly yes
 
 Host idc-aliyun-sh
     HostName 47.100.113.57
     User ecs-user
-    IdentityFile ~/.flinty/ssh/idc-aliyun-sh.pub
-    IdentitiesOnly yes
 
 Host idc-aws-sg
     HostName 52.220.5.200
     User admin
-    IdentityFile ~/.flinty/ssh/idc-aws-sg.pub
-    IdentitiesOnly yes
 
 Host idc-aws-sg-hf
     HostName 112.31.107.190
@@ -141,57 +121,39 @@ Host idc-hk-iepl-v6
 Host idc-aliyun-sg
     HostName 47.237.137.245
     User root
-    IdentityFile ~/.flinty/ssh/idc-aliyun-sg.pub
-    IdentitiesOnly yes
 
 Host idc-yxvm
     HostName 46.3.216.77
     User root
-    IdentityFile ~/.flinty/ssh/idc-yxvm.pub
-    IdentitiesOnly yes
 
 Host hf-linux
     HostName 192.168.5.12
     User flintylemming
-    IdentityFile ~/.flinty/ssh/hf-linux.pub
-    IdentitiesOnly yes
 
 Host hf-qts
     HostName 192.168.5.6
     User FlintyLemming
-    IdentityFile ~/.flinty/ssh/hf-qts.pub
-    IdentitiesOnly yes
 
 Host hf-truenas
     HostName 192.168.5.5
     User flintylemming
-    IdentityFile ~/.flinty/ssh/hf-truenas.pub
-    IdentitiesOnly yes
 
 Host hf-network-server
     HostName 192.168.5.9
     User flintylemming
-    IdentityFile ~/.flinty/ssh/hf-network-server.pub
-    IdentitiesOnly yes
 
 Host nj-fnos
     HostName 192.168.2.6
     User FlintyLemming
-    IdentityFile ~/.flinty/ssh/nj-fnos.pub
-    IdentitiesOnly yes
 
 Host nj-nanopi-neo3
     HostName 192.168.2.10
     User root
-    IdentityFile ~/.flinty/ssh/nj-nanopi-neo3.pub
-    IdentitiesOnly yes
 
 Host zs-zos
     HostName 192.168.6.6
     Port 10000
     User root
-    IdentityFile ~/.flinty/ssh/zs-zos.pub
-    IdentitiesOnly yes
 
 Host sdwan-us-la
     HostName 192.168.99.7
