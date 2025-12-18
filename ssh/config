@@ -36,6 +36,42 @@ Host inc-backup-server
     IdentityFile ~/.flinty/ssh/inc-backup-server.pub
     IdentitiesOnly yes
 
+Host inc-edr1
+    HostName 10.0.24.21
+    User flintylemming
+    IdentityFile ~/.flinty/ssh/inc-edr1.pub
+    IdentitiesOnly yes
+
+Host inc-edr2
+    HostName 10.0.24.27
+    User flintylemming
+    IdentityFile ~/.flinty/ssh/inc-edr2.pub
+    IdentitiesOnly yes
+
+Host inc-ldns-dt-1221
+    HostName 10.0.24.40
+    User flintylemming
+    IdentityFile ~/.flinty/ssh/inc-ldns-dt-1221.pub
+    IdentitiesOnly yes
+
+Host inc-arch
+    HostName 172.16.49.73
+    User root
+    IdentityFile ~/.flinty/ssh/inc-arch.pub
+    IdentitiesOnly yes
+
+Host inc-qts
+    HostName 172.16.49.43
+    User FlintyLemming
+    IdentityFile ~/.flinty/ssh/inc-qts.pub
+    IdentitiesOnly yes
+
+Host inc-dev-temp
+    HostName 10.0.24.26
+    User flintylemming
+    IdentityFile ~/.flinty/ssh/inc-dev-temp.pub
+    IdentitiesOnly yes
+
 Host idc-ucloud
     HostName 113.31.174.4
     User root
