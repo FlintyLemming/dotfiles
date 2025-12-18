@@ -50,6 +50,7 @@ Host inc-edr2
 
 Host inc-ldns-dt-1221
     HostName 10.0.24.40
+    Port 8851
     User flintylemming
     IdentityFile ~/.flinty/ssh/inc-ldns-dt-1221.pub
     IdentitiesOnly yes
