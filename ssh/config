@@ -137,6 +137,12 @@ Host hf-truenas
     IdentityFile ~/.flinty/ssh/hf-truenas.pub
     IdentitiesOnly yes
 
+Host hf-network-server
+    HostName 192.168.5.9
+    User flintylemming
+    IdentityFile ~/.flinty/ssh/hf-network-server.pub
+    IdentitiesOnly yes
+
 Host nj-fnos
     HostName 192.168.2.6
     User FlintyLemming
