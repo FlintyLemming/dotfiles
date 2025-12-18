@@ -54,6 +54,13 @@ Host idc-aws-sg
     IdentityFile ~/.flinty/ssh/idc-aws-sg.pub
     IdentitiesOnly yes
 
+Host idc-aws-sg-hf
+    HostName 112.31.107.190
+    Port 8848
+    User admin
+    IdentityFile ~/.flinty/ssh/idc-aws-sg.pub
+    IdentitiesOnly yes
+
 Host idc-hf-linux
     HostName 112.31.107.190
     Port 8850
@@ -84,6 +91,12 @@ Host idc-nj-fnos
 Host idc-hf-truenas
     HostName 112.31.107.190
     Port 8849
+    User flintylemming
+    IdentityFile ~/.flinty/ssh/hf-truenas.pub
+    IdentitiesOnly yes
+
+Host idc-hf-truenas-v6
+    HostName hf-truenas-v6.mitsea.com
     User flintylemming
     IdentityFile ~/.flinty/ssh/hf-truenas.pub
     IdentitiesOnly yes
