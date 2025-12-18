@@ -204,3 +204,10 @@ Host sdwan-us-la
     User root
     IdentityFile ~/.flinty/ssh/us-la.pub
     IdentitiesOnly yes
+
+Host frp-inc-xe9680
+    HostName frp-panel.mitsea.cn
+    User flintylemming
+    Port 7010
+    IdentityFile ~/.flinty/ssh/inc-xe9680.pub
+    IdentitiesOnly yes
