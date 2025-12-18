@@ -100,7 +100,7 @@ Host hf-qts
     IdentityFile ~/.flinty/ssh/hf-qts.pub
     IdentitiesOnly yes
 
-Host idc-hf-truenas
+Host hf-truenas
     HostName 192.168.5.5
     User flintylemming
     IdentityFile ~/.flinty/ssh/hf-truenas.pub
