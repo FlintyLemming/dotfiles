@@ -113,6 +113,12 @@ Host idc-aliyun-sg
     IdentityFile ~/.flinty/ssh/idc-aliyun-sg.pub
     IdentitiesOnly yes
 
+Host idc-yxvm
+    HostName 46.3.216.77
+    User root
+    IdentityFile ~/.flinty/ssh/idc-yxvm.pub
+    IdentitiesOnly yes
+
 Host hf-linux
     HostName 192.168.5.12
     User flintylemming
