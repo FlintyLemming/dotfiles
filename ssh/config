@@ -157,7 +157,7 @@ Host nj-nanopi-neo3
 
 Host zs-zos
     HostName 192.168.6.6
-    Prot 10000
+    Port 10000
     User root
     IdentityFile ~/.flinty/ssh/zs-zos.pub
     IdentitiesOnly yes
