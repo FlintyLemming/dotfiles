@@ -36,6 +36,8 @@ function fish_greeting
         set_color normal
     end
 
+    echo ""
+
     # 3. 包管理器逻辑 (优先检查 oma)
     set -l pm_name ""
     if type -q oma
