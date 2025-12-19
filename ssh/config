@@ -57,6 +57,10 @@ Host inc-dev-temp
     HostName 10.0.24.26
     User flintylemming
 
+Host inc-ai-max-395
+    HostName 172.16.48.146
+    User flintylemming
+
 Host idc-ucloud
     HostName 113.31.174.4
     User root
