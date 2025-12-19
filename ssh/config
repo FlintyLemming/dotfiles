@@ -1,6 +1,7 @@
 Host *
     IdentitiesOnly yes
     IdentityFile ~/.flinty/ssh/%n.pub
+    ForwardAgent yes
 
 Host inc-r750xa
     HostName 10.0.24.20
