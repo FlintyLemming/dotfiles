@@ -15,9 +15,9 @@ Host inc-xe9680
     HostName 10.0.24.40
     User flintylemming
 
-Host inc-dev
+Host inc-truenas
     HostName 172.16.48.254
-    User flintylemming
+    User truenas_admin
 
 Host inc-dev-et
     HostName 192.168.97.4
