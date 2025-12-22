@@ -137,6 +137,10 @@ Host idc-vultr-bgp
     HostName 137.220.34.171
     User root
 
+Host idc-dmit-lax
+    HostName 69.63.202.73
+    User root
+
 Host hf-linux
     HostName 192.168.5.12
     User flintylemming
