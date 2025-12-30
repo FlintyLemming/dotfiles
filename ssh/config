@@ -45,10 +45,6 @@ Host inc-ldns-dt-1221
     Port 8851
     User flintylemming
 
-Host inc-arch
-    HostName 172.16.49.73
-    User root
-
 Host inc-qts
     HostName 172.16.49.43
     User FlintyLemming
