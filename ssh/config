@@ -176,7 +176,13 @@ Host sdwan-us-la
     IdentityFile ~/.flinty/ssh/us-la.pub
 
 Host frp-inc-xe9680
-    HostName frp-panel.mitsea.cn
+    HostName 112.31.107.190
     User flintylemming
     Port 7010
     IdentityFile ~/.flinty/ssh/inc-xe9680.pub
+
+Host frp-inc-r750xa
+    HostName 112.31.107.190
+    User flintylemming
+    Port 7011
+    IdentityFile ~/.flinty/ssh/inc-r750xa.pub
