@@ -8,6 +8,9 @@ else
     end
 end
 
+set -gx LANG C.UTF-8
+set -gx LC_ALL C.UTF-8
+
 # 禁用 Fish 默认欢迎语
 set -g fish_greeting ""
 
@@ -148,10 +151,6 @@ function portcheck
     end
 
     echo $port
-end
-
-function nano --wraps nano
-    env LANG=C.UTF-8 LC_ALL=C.UTF-8 nano $argv
 end
 
 abbr -a port 'sudo ss -tulnp | grep'
