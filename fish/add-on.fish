@@ -10,6 +10,7 @@ end
 
 set -gx LANG C.UTF-8
 set -gx LC_ALL C.UTF-8
+set -gx EDITOR nano
 
 # 禁用 Fish 默认欢迎语
 set -g fish_greeting ""
