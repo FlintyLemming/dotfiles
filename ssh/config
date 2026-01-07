@@ -137,6 +137,10 @@ Host idc-dmit-lax
     HostName 69.63.202.73
     User root
 
+Host idc-op-eu
+    HostName 51.158.146.60
+    User flintylemming
+
 Host hf-linux
     HostName 192.168.5.12
     User flintylemming
