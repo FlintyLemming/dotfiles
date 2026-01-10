@@ -201,6 +201,6 @@ Host frp-inc-r750xa
 
 Host frp-us-la
     HostName 112.31.107.190
-    User flintylemming
+    User root
     Port 7012
     IdentityFile  ~/.flinty/ssh/us-la.pub
