@@ -195,7 +195,7 @@ Host frp-inc-xe9680
 
 Host frp-inc-r750xa
     HostName 112.31.107.190
-    User flintylemming
+    User ubuntu
     Port 7011
     IdentityFile ~/.flinty/ssh/inc-r750xa.pub
 
