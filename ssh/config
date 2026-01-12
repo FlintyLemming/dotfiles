@@ -153,6 +153,10 @@ Host idc-op-eu
     HostName 51.158.146.60
     User flintylemming
 
+Host idc-zouter-hk
+    HostName 103.97.200.27
+    User root
+
 Host hf-linux
     HostName 192.168.5.12
     User flintylemming
