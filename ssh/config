@@ -8,13 +8,6 @@ Host git.mitsea.com
     User git
     IdentityFile ~/.flinty/ssh/app-gitea-selfhost.pub
 
-Host git.liandisys.com.cn
-    HostName git.liandisys.com.cn
-    User git
-    IdentityFile ~/.flinty/ssh/app-gitlab-ce.pub
-    HostKeyAlgorithms +ssh-rsa
-    PubkeyAcceptedAlgorithms +ssh-rsa
-
 Host inc-r750xa
     HostName 10.0.24.20
     User ubuntu
