@@ -64,7 +64,7 @@ Host inc-ai-max-395
 
 Host idc-ucloud
     HostName 113.31.174.4
-    User root
+    User flintylemming
 
 Host idc-aliyun-sh
     HostName 47.100.113.57
